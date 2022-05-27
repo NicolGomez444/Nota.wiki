@@ -5,8 +5,8 @@
 | Autor | Nicol Gómez - 29/03/2022 |
 | Nombre | Estudiante Registrado |
 | Descripción | Al ingresar el código de un estudiante ya registrado, aparecerán los datos del estudiante, Código del estudiante, nombre del estudiante, la materia, las 4 notas y la nota final. |
-| Datos entrada| Código estudiante y materia  |
-| Datos salida| Datos del estudiante (Nombre del estudiante, Código del estudiante, las cuatro notas y la nota final. |
+| Datos entrada| Código del estudiante |
+| Datos salida| Datos del estudiante (Nombre del estudiante, Código del estudiante, materia, las cuatro notas y la nota final. |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A |
