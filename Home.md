@@ -1,0 +1,7 @@
+Aplicación para calcular, registrar y/o guardar la nota final de varios estudiantes .La nota se calcula ingresando el nombre del estudiante,el codigo del estudiante, la materia y sus 4 notas (primera: 25%, la segunda: 35%,la tercera: 15% y la cuarta: 25%).Tambien busca la nota final de un estudiante que ya halla sido registrado, ingresando el código y la materia.
+
+| Requerimientos | Versión |
+|------|-----|
+| JDK |1.8 o superior|
+| JUnit |4|
+| GestorArchivos |2|
